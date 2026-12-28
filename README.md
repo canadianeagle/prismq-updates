@@ -6,11 +6,13 @@ Control a resonance only when it jumps out. PRISMQ combines a live spectrum with
 
 ![PRISMQ equalizer graph with band controls and the frequency spectrum.](https://pub-6083e6c138814c7ab54752ad53b632a6.r2.dev/prismq/main-4f2a206cef4d.png)
 
-## Listen and download
+## Listen and browse sound packs
 
-[Listen to PRISMQ on Truevined](https://www.truevined.com/plugins/prismq#plugin-demos) · [Free WAV and SFZ packs](https://www.truevined.com/plugins/prismq#plugin-packs)
+[Listen to PRISMQ on Truevined](https://www.truevined.com/plugins/prismq#plugin-demos) · [Browse sound packs](https://www.truevined.com/plugins/prismq#plugin-packs)
 
-[Download the Windows x64 setup · 1.2.10](https://github.com/canadianeagle/prismq-updates/releases/download/installer-v1.2.10/PRISMQ-1.2.10-Windows-Setup.exe) for free. An activation code unlocks processing. Check [license availability on Truevined](https://www.truevined.com/plugins/prismq) before installing. The setup is unsigned and Windows may display an unknown publisher warning.
+Audio previews are public. Downloading full WAV and SFZ archives requires a qualifying plugin purchase.
+
+[Download the Windows x64 setup · 1.2.10](https://github.com/canadianeagle/prismq-updates/releases/download/installer-v1.2.10/PRISMQ-1.2.10-Windows-Setup.exe) for free. An activation code unlocks processing. New licenses are currently unavailable. Check [license availability on Truevined](https://www.truevined.com/plugins/prismq) before installing. The setup is unsigned and Windows may display an unknown publisher warning.
 
 **Setup SHA-256** `62a49735b034e9f55d7c7d0a8c8a5b29a5fa638af1a3304c56d604accdee39c6`
 
